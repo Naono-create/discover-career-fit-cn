@@ -1,0 +1,4 @@
+interface:
+  display_name: "中国职业方向探索"
+  short_description: "用证据访谈和低风险实验，找到适合中国现实的职业方向"
+  default_prompt: "使用 $discover-career-fit-cn 帮我梳理有证据支持的职业方向，并设计一个低风险验证计划。"
