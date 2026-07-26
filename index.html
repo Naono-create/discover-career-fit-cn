@@ -132,6 +132,22 @@
           </aside>
         </div>
 
+        <div class="job-section">
+          <div class="section-heading compact">
+            <div>
+              <div class="eyebrow">ROLE MAP</div>
+              <h3>适合你优先验证的岗位</h3>
+              <p class="section-copy">不是“天选岗位”，而是更可能同时用到你两种工作能量的岗位原型。</p>
+            </div>
+          </div>
+          <div id="jobCards" class="job-cards"></div>
+          <div class="stage-advice">
+            <span>根据你当前阶段</span>
+            <p id="stageAdvice"></p>
+          </div>
+          <p class="section-note">同一个岗位名称在不同公司里可能完全不同。投递前请先看职位描述中的日常任务，而不只看岗位名。</p>
+        </div>
+
         <div class="route-section">
           <div class="section-heading compact">
             <div><div class="eyebrow">THREE WAYS FORWARD</div><h3>把方向放回现实</h3></div>
@@ -147,8 +163,25 @@
           <div id="experimentBody" class="experiment-body"></div>
         </div>
 
+        <div class="todo-box">
+          <div class="todo-head">
+            <div>
+              <div class="eyebrow">YOUR 14-DAY TODO LIST</div>
+              <h3>接下来，照着做就行</h3>
+              <p>先完成一个岗位验证闭环，再决定要不要转行、报课或辞职。</p>
+            </div>
+            <div class="todo-status">
+              <strong id="todoProgressText">0 / 8</strong>
+              <span>已完成</span>
+            </div>
+          </div>
+          <div class="todo-progress" aria-hidden="true"><span id="todoProgressBar"></span></div>
+          <div id="todoList" class="todo-list"></div>
+          <button class="button secondary compact-button" id="copyTodoButton" type="button">复制行动清单</button>
+        </div>
+
         <div class="result-actions">
-          <button class="button primary" id="copyButton" type="button">复制这份结果</button>
+          <button class="button primary" id="copyButton" type="button">复制完整结果 + To-do</button>
           <button class="button secondary" id="againButton" type="button">再测一次</button>
         </div>
         <p class="disclaimer">职业方向探索器不是经过常模和信效度检验的心理量表，也不能替代专业职业咨询。它的价值在于帮你找到值得验证的假设。</p>
